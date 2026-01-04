@@ -1,0 +1,6 @@
+# In terminal
+touch .env
+
+REACT_APP_TMDB_API_KEY=y74d2cab77d1d8199a2b5407965caa13f
+REACT_APP_TMDB_BASE_URL=https://api.themoviedb.org/3
+REACT_APP_TMDB_IMAGE_BASE_URL=https://image.tmdb.org/t/p
